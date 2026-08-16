@@ -1,36 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 📝 My To-Do List
 
-## Getting Started
+A modern, responsive, multi-user To-Do List web application built using Next.js, React, Supabase, and Tailwind CSS.
 
-First, run the development server:
+Users can create an account, log in, create tasks, edit tasks, mark tasks as completed, delete tasks, search tasks, filter tasks, and log out.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Live Demo
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+https://todo-app-eight-neon-20.vercel.app
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 📂 GitHub Repository
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+https://github.com/qurat070903/todo-app
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## ✨ Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- User Registration
+- User Login
+- User Logout
+- Supabase Authentication
+- Create Tasks
+- Edit Tasks
+- Delete Tasks
+- Mark Tasks as Completed
+- Search Tasks
+- Filter Tasks
+  - All
+  - Active
+  - Completed
+- Task Statistics
+  - Total Tasks
+  - Active Tasks
+  - Completed Tasks
+- Dark Mode
+- Responsive Design
+- User-specific Tasks
+- Row Level Security
+- Cloud Database
+- Vercel Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🛠️ Technologies Used
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Frontend
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- React
+- Next.js
+- JavaScript
+- Tailwind CSS
+
+### Backend / Database
+
+- Supabase
+- PostgreSQL
+- Supabase Authentication
+- Row Level Security (RLS)
+
+### Deployment
+
+- Vercel
+
+### Development Tools
+
+- Visual Studio Code
+- Git
+- GitHub
+- npm
+
+---
+
+## 🏗️ Project Structure
+
+```text
+todo-app/
+│
+├── app/
+│   ├── auth/
+│   │   └── page.js
+│   │
+│   ├── page.js
+│   ├── layout.js
+│   └── globals.css
+│
+├── lib/
+│   └── supabase.js
+│
+├── public/
+│
+├── .env.local
+├── .gitignore
+├── package.json
+└── README.md
